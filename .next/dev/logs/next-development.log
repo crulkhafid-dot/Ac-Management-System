@@ -1,0 +1,636 @@
+[00:00:12.749] Server  LOG      ✓ Ready in 9.6s
+[00:04:16.499] Server  LOG      ○ Compiling /dashboard/customers ...
+[00:04:33.441] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:04:33.635] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/dashboard..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         data-jvyycdlz="true"
+                        >
+                  ...
+
+[00:05:37.532] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:05:38.538] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/dashboard..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         data-jvyycdlz="true"
+                        >
+                  ...
+
+[00:06:48.543] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:09:16.868] Server  LOG      ✓ Compiled in 806ms
+[00:09:20.197] Browser ERROR   ./app/ui/dashboard/nav-links.tsx:10:8
+Parsing ecmascript source code failed
+   8 | // Map of links to display in the side navigation.
+   9 | // Depending on the size of the application, this would be stored in a database.
+> 10 | https: const links = [
+     |        ^^^^^
+  11 |   { name: "Home", href: "/dashboard", icon: HomeIcon },
+  12 |   {
+  13 |     name: "Invoices",
+
+Expression expected
+
+Import trace:
+  Server Component:
+    ./app/ui/dashboard/nav-links.tsx
+    ./app/ui/dashboard/sidenav.tsx
+    ./app/dashboard/layout.tsx
+[00:09:28.678] Server  LOG      ✓ Compiled in 161ms
+[00:09:46.190] Browser ERROR   ./app/ui/dashboard/nav-links.tsx:34:9
+Parsing ecmascript source code failed
+  32 |             <p className="hidden md:block">{link.name}</p>
+  33 |           </a>
+> 34 |         );
+     |         ^
+  35 |       })}
+  36 |     </>
+  37 |   );
+
+Expected '</', got ')'
+
+Import trace:
+  Server Component:
+    ./app/ui/dashboard/nav-links.tsx
+    ./app/ui/dashboard/sidenav.tsx
+    ./app/dashboard/layout.tsx
+[00:09:48.190] Browser ERROR   ./app/ui/dashboard/nav-links.tsx:34:9
+Parsing ecmascript source code failed
+  32 |             <p className="hidden md:block">{link.name}</p>
+  33 |           <Link
+> 34 |         );
+     |         ^
+  35 |       })}
+  36 |     </>
+  37 |   );
+
+Expected '</', got ')'
+
+Import trace:
+  Server Component:
+    ./app/ui/dashboard/nav-links.tsx
+    ./app/ui/dashboard/sidenav.tsx
+    ./app/dashboard/layout.tsx
+[00:09:52.201] Browser ERROR   ./app/ui/dashboard/nav-links.tsx:34:9
+Parsing ecmascript source code failed
+  32 |             <p className="hidden md:block">{link.name}</p>
+  33 |           </Link
+> 34 |         );
+     |         ^
+  35 |       })}
+  36 |     </>
+  37 |   );
+
+Expected '</', got ')'
+
+Import trace:
+  Server Component:
+    ./app/ui/dashboard/nav-links.tsx
+    ./app/ui/dashboard/sidenav.tsx
+    ./app/dashboard/layout.tsx
+[00:10:01.616] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:11:26.497] Server  LOG      ✓ Compiled in 168ms
+[00:11:30.420] Server  LOG      ✓ Compiled in 1934ms
+[00:11:40.399] Server  LOG      ✓ Compiled in 631ms
+[00:11:59.185] Server  LOG      ✓ Compiled in 396ms
+[00:12:01.192] Browser ERROR   ./app/ui/dashboard/nav-links.tsx:24:3
+Parsing ecmascript source code failed
+  22 | export default function NavLinks()
+  23 | const pathname = usePathname(); {
+> 24 |   return (
+     |   ^^^^^^^^
+> 25 |     <>
+     | ^^^^^^
+> 26 |       {links.map((link) => {
+     | ^^^^^^
+> 27 |         const LinkIcon = link.icon;
+     | ^^^^^^
+> 28 |         return (
+     | ^^^^^^
+> 29 |           <Link
+     | ^^^^^^
+> 30 |             key={link.name}
+     | ^^^^^^
+> 31 |             href={link.href}
+     | ^^^^^^
+> 32 |             className="flex h-[48px] grow items-center justify-center gap-2 rounded-md bg-gray-50 p-3 text-sm font-medium hover:bg-sky-100 hover:text-blue-600 md:flex-none md:justify-start md:p-2 md:px-3"
+     | ^^^^^^
+> 33 |           >
+     | ^^^^^^
+> 34 |             <LinkIcon className="w-6" />
+     | ^^^^^^
+> 35 |             <p className="hidden md:block">{link.name}</p>
+     | ^^^^^^
+> 36 |           </Link>
+     | ^^^^^^
+> 37 |         );
+     | ^^^^^^
+> 38 |       })}
+     | ^^^^^^
+> 39 |     </>
+     | ^^^^^^
+> 40 |   );
+     | ^^^^^
+  41 | }
+  42 |
+
+Return statement is not allowed here
+
+Import trace:
+  Server Component:
+    ./app/ui/dashboard/nav-links.tsx
+    ./app/ui/dashboard/sidenav.tsx
+    ./app/dashboard/layout.tsx
+[00:12:08.196] Server  LOG      ✓ Compiled in 2.2s
+[00:12:32.115] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:12:33.088] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/dashboard..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         data-jvyycdlz="true"
+                        >
+                  ...
+
+[00:13:32.561] Server  LOG      ✓ Compiled in 157ms
+[00:14:11.149] Server  LOG      ✓ Compiled in 160ms
+[00:14:12.200] Browser ERROR   ./app/ui/dashboard/nav-links.tsx:39:13
+Parsing ecmascript source code failed
+  37 |               }
+  38 |             )}
+> 39 |             "flex h-[48px] grow items-center justify-center gap-2 rounded-md bg-gray-50 p-3 text-sm font-medium hover:bg-sky-100 hover:text-blue-600 md:flex-none md:justify-start md:p-2 md:px-3"
+     |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  40 |           >
+  41 |             <LinkIcon className="w-6" />
+  42 |             <p className="hidden md:block">{link.name}</p>
+
+Expected '</', got 'string literal (flex h-[48px] grow items-center justify-center gap-2 rounded-md bg-gray-50 p-3 text-sm font-medium hover:bg-sky-100 hover:text-blue-600 md:flex-none md:justify-start md:p-2 md:px-3, "flex h-[48px] grow items-center justify-center gap-2 rounded-md bg-gray-50 p-3 text-sm font-medium hover:bg-sky-100 hover:text-blue-600 md:flex-none md:justify-start md:p-2 md:px-3")'
+
+Import trace:
+  Server Component:
+    ./app/ui/dashboard/nav-links.tsx
+    ./app/ui/dashboard/sidenav.tsx
+    ./app/dashboard/layout.tsx
+[00:14:12.200] Browser ERROR   ./app/ui/dashboard/nav-links.tsx:39:13
+Parsing ecmascript source code failed
+  37 |               }
+  38 |             )}
+> 39 |             "flex h-[48px] grow items-center justify-center gap-2 rounded-md bg-gray-50 p-3 text-sm font-medium hover:bg-sky-100 hover:text-blue-600 md:flex-none md:justify-start md:p-2 md:px-3"
+     |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  40 |           >
+  41 |             <LinkIcon className="w-6" />
+  42 |             <p className="hidden md:block">{link.name}</p>
+
+Expected '</', got 'string literal (flex h-[48px] grow items-center justify-center gap-2 rounded-md bg-gray-50 p-3 text-sm font-medium hover:bg-sky-100 hover:text-blue-600 md:flex-none md:justify-start md:p-2 md:px-3, "flex h-[48px] grow items-center justify-center gap-2 rounded-md bg-gray-50 p-3 text-sm font-medium hover:bg-sky-100 hover:text-blue-600 md:flex-none md:justify-start md:p-2 md:px-3")'
+
+Import trace:
+  Server Component:
+    ./app/ui/dashboard/nav-links.tsx
+    ./app/ui/dashboard/sidenav.tsx
+    ./app/dashboard/layout.tsx
+[00:14:13.192] Browser ERROR   ./app/ui/dashboard/nav-links.tsx:39:13
+Parsing ecmascript source code failed
+  37 |               }
+  38 |             )}
+> 39 |             "flex h-[48px] grow items-center justify-center gap-2 rounded-md bg-gray-50 p-3 text-sm font-medium hover:bg-sky-100 hover:text-blue-600 md:flex-none md:justify-start md:p-2 md:px-3"
+     |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  40 |           >
+  41 |             <LinkIcon className="w-6" />
+  42 |             <p className="hidden md:block">{link.name}</p>
+
+Expected '</', got 'string literal (flex h-[48px] grow items-center justify-center gap-2 rounded-md bg-gray-50 p-3 text-sm font-medium hover:bg-sky-100 hover:text-blue-600 md:flex-none md:justify-start md:p-2 md:px-3, "flex h-[48px] grow items-center justify-center gap-2 rounded-md bg-gray-50 p-3 text-sm font-medium hover:bg-sky-100 hover:text-blue-600 md:flex-none md:justify-start md:p-2 md:px-3")'
+
+Import trace:
+  Server Component:
+    ./app/ui/dashboard/nav-links.tsx
+    ./app/ui/dashboard/sidenav.tsx
+    ./app/dashboard/layout.tsx
+[00:14:15.193] Browser ERROR   ./app/ui/dashboard/nav-links.tsx:39:13
+Parsing ecmascript source code failed
+  37 |               }
+  38 |             )}
+> 39 |             "flex h-[48px] grow items-center justify-center gap-2 rounded-md bg-gray-50 p-3 text-sm font-medium hover:bg-sky-100 hover:text-blue-600 md:flex-none md:justify-start md:p-2 md:px-3"
+     |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  40 |           >
+  41 |             <LinkIcon className="w-6" />
+  42 |             <p className="hidden md:block">{link.name}</p>
+
+Expected '</', got 'string literal (flex h-[48px] grow items-center justify-center gap-2 rounded-md bg-gray-50 p-3 text-sm font-medium hover:bg-sky-100 hover:text-blue-600 md:flex-none md:justify-start md:p-2 md:px-3, "flex h-[48px] grow items-center justify-center gap-2 rounded-md bg-gray-50 p-3 text-sm font-medium hover:bg-sky-100 hover:text-blue-600 md:flex-none md:justify-start md:p-2 md:px-3")'
+
+Import trace:
+  Server Component:
+    ./app/ui/dashboard/nav-links.tsx
+    ./app/ui/dashboard/sidenav.tsx
+    ./app/dashboard/layout.tsx
+[00:14:26.398] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:26.617] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/dashboard..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         data-jvyycdlz="true"
+                        >
+                  ...
+
+[00:14:56.987] Server  LOG      ✓ Compiled in 135ms
+[00:14:58.365] Server  LOG      ✓ Compiled in 172ms
+[00:14:59.191] Browser ERROR   ./app/ui/dashboard/nav-links.tsx:37:16
+Parsing ecmascript source code failed
+  35 |           >
+  36 |             <LinkIcon className="w-6" />
+> 37 |             <p className="hidden md:block">{link.name}</p>
+     |                ^^^^^^^^^
+  38 |           </Link>
+  39 |         );
+  40 |       })}
+
+Expected '</', got 'className'
+
+Import trace:
+  Server Component:
+    ./app/ui/dashboard/nav-links.tsx
+    ./app/ui/dashboard/sidenav.tsx
+    ./app/dashboard/layout.tsx
+[00:15:10.622] Server  LOG      ✓ Compiled in 129ms
+[00:15:11.187] Browser ERROR   ./app/ui/dashboard/nav-links.tsx:40:13
+Parsing ecmascript source code failed
+  38 |               },
+  39 |             )}
+> 40 |             <LinkIcon className="w-6" />
+     |             ^
+  41 |             <p className="hidden md:block">{link.name}</p>
+  42 |           </Link>
+  43 |         );
+
+Expression expected
+
+Import trace:
+  Server Component:
+    ./app/ui/dashboard/nav-links.tsx
+    ./app/ui/dashboard/sidenav.tsx
+    ./app/dashboard/layout.tsx
+[00:15:12.980] Server  LOG      ✓ Compiled in 148ms
+[00:15:13.192] Browser ERROR   ./app/ui/dashboard/nav-links.tsx:37:16
+Parsing ecmascript source code failed
+  35 |           >
+  36 |             <LinkIcon className="w-6" />
+> 37 |             <p className="hidden md:block">{link.name}</p>
+     |                ^^^^^^^^^
+  38 |           </Link>
+  39 |         );
+  40 |       })}
+
+Expected '</', got 'className'
+
+Import trace:
+  Server Component:
+    ./app/ui/dashboard/nav-links.tsx
+    ./app/ui/dashboard/sidenav.tsx
+    ./app/dashboard/layout.tsx
+[00:15:16.194] Browser ERROR   ./app/ui/dashboard/nav-links.tsx:38:16
+Parsing ecmascript source code failed
+  36 |             >
+  37 |             <LinkIcon className="w-6" />
+> 38 |             <p className="hidden md:block">{link.name}</p>
+     |                ^^^^^^^^^
+  39 |           </Link>
+  40 |         );
+  41 |       })}
+
+Expected '</', got 'className'
+
+Import trace:
+  Server Component:
+    ./app/ui/dashboard/nav-links.tsx
+    ./app/ui/dashboard/sidenav.tsx
+    ./app/dashboard/layout.tsx
+[00:15:17.035] Server  LOG      ✓ Compiled in 112ms
+[00:15:17.191] Browser ERROR   ./app/ui/dashboard/nav-links.tsx:35:11
+Parsing ecmascript source code failed
+  33 |             className={clsx(
+  34 |             className="flex h-[48px] grow items-center justify-center gap-2 rounded-md bg-gray-50 p-3 text-sm font-medium hover:bg-sky-100 hover:text-blue-600 md:flex-none md:justify-start md:p-2 md:px-3"
+> 35 |           {
+     |           ^
+  36 |                 'bg-sky-100 text-blue-600': pathname === link.href,
+  37 |               },
+  38 |             )}
+
+Expected '</', got '{'
+
+Import trace:
+  Server Component:
+    ./app/ui/dashboard/nav-links.tsx
+    ./app/ui/dashboard/sidenav.tsx
+    ./app/dashboard/layout.tsx
+[00:15:26.194] Browser ERROR   ./app/ui/dashboard/nav-links.tsx:35:11
+Parsing ecmascript source code failed
+  33 |             className={clsx(
+  34 |             "flex h-[48px] grow items-center justify-center gap-2 rounded-md bg-gray-50 p-3 text-sm font-medium hover:bg-sky-100 hover:text-blue-600 md:flex-none md:justify-start md:p-2 md:px-3"
+> 35 |           {
+     |           ^
+  36 |                 'bg-sky-100 text-blue-600': pathname === link.href,
+  37 |               },
+  38 |             )}
+
+Expected '</', got '{'
+
+Import trace:
+  Server Component:
+    ./app/ui/dashboard/nav-links.tsx
+    ./app/ui/dashboard/sidenav.tsx
+    ./app/dashboard/layout.tsx
+[00:15:29.183] Browser ERROR   ./app/ui/dashboard/nav-links.tsx:35:11
+Parsing ecmascript source code failed
+  33 |             className={clsx(
+  34 |             "flex h-[48px] grow items-center justify-center gap-2 rounded-md bg-gray-50 p-3 text-sm font-medium hover:bg-sky-100 hover:text-blue-600 md:flex-none md:justify-start md:p-2 md:px-3"
+> 35 |           {
+     |           ^
+  36 |                 'bg-sky-100 text-blue-600': pathname === link.href,
+  37 |               },
+  38 |             )}
+
+Expected '</', got '{'
+
+Import trace:
+  Server Component:
+    ./app/ui/dashboard/nav-links.tsx
+    ./app/ui/dashboard/sidenav.tsx
+    ./app/dashboard/layout.tsx
+[00:15:29.183] Browser ERROR   ./app/ui/dashboard/nav-links.tsx:35:11
+Parsing ecmascript source code failed
+  33 |             className={clsx(
+  34 |             "flex h-[48px] grow items-center justify-center gap-2 rounded-md bg-gray-50 p-3 text-sm font-medium hover:bg-sky-100 hover:text-blue-600 md:flex-none md:justify-start md:p-2 md:px-3"
+> 35 |           {
+     |           ^
+  36 |                 'bg-sky-100 text-blue-600': pathname === link.href,
+  37 |               },
+  38 |             )}
+
+Expected '</', got '{'
+
+Import trace:
+  Server Component:
+    ./app/ui/dashboard/nav-links.tsx
+    ./app/ui/dashboard/sidenav.tsx
+    ./app/dashboard/layout.tsx
+[00:15:29.183] Browser ERROR   ./app/ui/dashboard/nav-links.tsx:35:11
+Parsing ecmascript source code failed
+  33 |             className={clsx(
+  34 |             "flex h-[48px] grow items-center justify-center gap-2 rounded-md bg-gray-50 p-3 text-sm font-medium hover:bg-sky-100 hover:text-blue-600 md:flex-none md:justify-start md:p-2 md:px-3"
+> 35 |           {
+     |           ^
+  36 |                 'bg-sky-100 text-blue-600': pathname === link.href,
+  37 |               },
+  38 |             )}
+
+Expected '</', got '{'
+
+Import trace:
+  Server Component:
+    ./app/ui/dashboard/nav-links.tsx
+    ./app/ui/dashboard/sidenav.tsx
+    ./app/dashboard/layout.tsx
+[00:15:54.211] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:15:54.478] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/dashboard..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         data-jvyycdlz="true"
+                        >
+                  ...
+
+[00:16:59.895] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:17:00.113] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/dashboard..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         data-jvyycdlz="true"
+                        >
+                  ...
+
+[00:21:27.631] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:21:27.632] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/dashboard" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         data-jvyycdlz="true"
+                        >
+                  ...
+
+[00:30:31.847] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:31:28.105] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:31:28.295] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/dashboard..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         data-jvyycdlz="true"
+                        >
+                  ...
+

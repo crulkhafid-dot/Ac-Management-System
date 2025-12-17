@@ -1,0 +1,1 @@
+{"version":3,"sources":["../../../../app/dashboard/page.tsx"],"sourcesContent":["export default function Page() {\r\n  return <p>Dashboard Page</p>;\r\n}\r\n"],"names":[],"mappings":"iXAAe,SAAS,IACtB,MAAO,CAAA,EAAA,EAAA,GAAA,EAAC,IAAA,UAAE,kBACZ"}
